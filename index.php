@@ -1,7 +1,11 @@
 <?php
 require_once __DIR__ . '/includes/init.php';
 
+exigir_login();
+
 $produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchALL();
+
+$titulo = 'Produtos';
 
 require_once __DIR__ . '/includes/header.php';
 ?>
